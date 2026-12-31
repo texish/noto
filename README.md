@@ -12,7 +12,7 @@ Add it to a project:
 
 and name it in the document:
 
-    \typeface{noto}
+    \setmainfont{Noto Serif}
 
 The files of Noto Serif say of themselves that they are under the Apache License 2.0. Google has since put that version under the SIL Open Font License. Both texts are here; the older one is `LICENSE-APACHE.txt`.
 
